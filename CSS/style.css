@@ -1,0 +1,64 @@
+:root{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(183, 183, 189);
+}
+
+#text-body{
+    width: 60%;
+    padding-inline: 50px;
+    background-image:url("../image/177188-nature-landscape-lake-sunset-Saint_Mary_Lake-Montana-mountain-USA-reflection-calm-rock-rock_formation.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.line{
+    width: 180px;
+    height: 5px;
+    background-color: #fff;
+}
+.text-class{
+    height: 90dvh;
+}
+#search-input{
+    background-color: #b7b7bd53;
+}
+#search-input::placeholder{
+    color: white;
+}
+#logo{
+    text-shadow: 7px 7px 1px black;
+}
+
+.today{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.weather-body{
+    color: #5DA6DF;
+    font-style: italic;
+    width: 40%;
+}
+.weather-body h2{
+    text-shadow: 3px 3px 5px #2780c4;
+}
+
+.weather-body .card{
+    border: 2px solid #5DA6DF;
+    box-shadow: 5px 5px 10px 7px #2780c4 ;
+    transition: all 1s;
+    -webkit-transition: all 1s;
+    -moz-transition: all 1s;
+    -ms-transition: all 1s;
+    -o-transition: all 1s;
+}
+.weather-body .card:hover{
+    transform: scale(0.9);
+    -webkit-transform: scale(0.9);
+    -moz-transform: scale(0.9);
+    -ms-transform: scale(0.9);
+    -o-transform: scale(0.9);
+}

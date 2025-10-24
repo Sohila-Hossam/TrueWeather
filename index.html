@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<div id="body" class="mt-4">
+    <div class="container d-flex bg-white rounded-5 p-0">
+    <div id="text-body" class="rounded-5">
+        <nav class="navbar navbar-expand-lg bg-transparent position-fixed mt-2">
+            <div class="container">
+                <a id="logo" class="navbar-brand text-white" href="#">TrueWeather</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                </div>
+            </div>
+        </nav>
+        <div class="text-class d-flex justify-content-center align-items-center ">
+            <div>
+                <h1 class="mb-2 text-white">Check the weather arount you</h1>
+                <div class="line m-auto mb-5"></div>
+                <div>
+                    <input oninput="mainSearch()" id="search-input" list="country" class="form-control w-100 m-auto rounded-1 text-white" placeholder="Enter your country">
+                    <datalist id="country"></datalist>
+                </div>
+            </div>
+        </div>
+    </div>
+        
+        <div class="weather-body bg-white rounded-5">
+            <div class="container pt-1 px-5">
+                <div id="row1" class="row text-center"></div>
+                <br>
+                <div id="row2" class="row text-center"></div>
+        </div>
+    </div>
+</div>
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+</body>
+</html>
